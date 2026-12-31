@@ -2,15 +2,15 @@
   <img src="imagenes/cabecera.svg" width="100%" alt="Alberto Corredera, docente especializado en inteligencia artificial. Doctor Ingeniero de Telecomunicación. Debajo, una rejilla de puntos recorrida por una onda, como un aula vista desde la pizarra.">
 </p>
 
-Enseño inteligencia artificial, de los modelos generativos a su uso en la empresa, a quienes van a trabajar con ella. Llego al aula con más de 25 años en tecnología empresarial y combino las clases con mi trabajo como arquitecto de soluciones.
+Enseño inteligencia artificial, de los modelos generativos a su uso en la empresa, a quienes van a trabajar con ella. Llego al aula con más de 25 años en tecnología empresarial y combino las clases con mi trabajo como arquitecto de Soluciones de Seguridad en San2.
 
 También creo contenido educativo y participo en proyectos de innovación docente.
 
-[Docencia](#docencia) | [Libros](#libros) | [Proyectos](#proyectos-educativos) | [Recorrido](#de-la-empresa-al-aula) | [Investigación](#investigación) | [Contacto](#contacto)
+[Docencia](#docencia) | [Libros](#libros) | [Proyectos](#proyectos-educativos) | [Recorrido](#recorrido-profesional) | [Investigación](#investigación) | [Contacto](#contacto)
 
 ## Docencia
 
-Soy profesor en U-tad, en tres titulaciones:
+Doy clase de estas tres materias:
 
 **Modelos Generativos**<br>
 Máster Universitario en Inteligencia Artificial Aplicada a la Ingeniería del Software.
@@ -44,9 +44,9 @@ ERP y CRM con ERPNext y Odoo: instalación, configuración, API, informes y desa
 ### En preparación
 
 <p align="center">
-  <img src="imagenes/libro_sensor.svg" width="25%" alt="Ilustración del libro Del sensor a la decisión">
+  <img src="imagenes/cubierta_del_sensor.jpg" width="34%" alt="Cubierta de Del sensor a la decisión: una planta de alimentación vista desde arriba, con sensores conectados">
   &nbsp;
-  <img src="imagenes/libro_sge.svg" width="25%" alt="Ilustración del libro Sistemas de gestión empresarial">
+  <img src="imagenes/libro_sge.svg" width="34%" alt="Ilustración del libro Sistemas de gestión empresarial">
 </p>
 
 - **Del sensor a la decisión.** Reglas, modelos y agentes de IA en la empresa conectada. *Título provisional.*
@@ -58,16 +58,16 @@ ERP y CRM con ERPNext y Odoo: instalación, configuración, API, informes y desa
 - **Arduino + Braille**: proyecto educativo inclusivo con impresión 3D y Arduino.
 - **Sostenibilidad e IA en Secundaria**: trabajo de fin de máster sobre educación tecnológica y ética en el uso de la IA.
 
-## De la empresa al aula
+## Recorrido profesional
 
-<img src="imagenes/recorrido.svg" width="100%" alt="Recorrido: IBM desde 1998, Software AG desde 2013, fundador y CTO de ERIS Innovation desde 2015, doctorado en la Universidad Politécnica de Madrid en 2019, CTO en dos empresas de Londres desde 2021 y profesor en U-tad desde 2026.">
+<img src="imagenes/recorrido.svg" width="100%" alt="Recorrido: IBM desde 1998, Software AG desde 2013, fundador y CTO de ERIS Innovation desde 2015, doctorado en la Universidad Politécnica de Madrid en 2019, CTO en dos empresas de Londres desde 2021 y arquitecto de Soluciones de Seguridad en San2 desde 2026.">
 
 <details>
 <summary><b>Ver el recorrido con detalle</b></summary>
 
 <br>
 
-- **San2 Innovación Sostenible**, desde 2026. Arquitecto de soluciones.
+- **San2 Innovación Sostenible**, desde 2026. Arquitecto de Soluciones de Seguridad.
 - **IASE International**, Londres, 2023-2024. CTO global: plataformas en 35 países con equipos distribuidos.
 - **Knowledge Analytics & Evaluation**, Londres, 2021-2023. CTO: datos y analítica con IA para decisiones estratégicas.
 - **ERIS Innovation**, Madrid, desde 2015. Fundador y CTO: soluciones de IA para defensa, banca y salud.
@@ -91,6 +91,6 @@ Mi tesis, *Emotion-Aware Cyber-Physical Systems*, trata de sistemas ciberfísico
 
 ## Contacto
 
-[Web](https://acorredera.github.io/) | [Escríbeme](mailto:alberto.corredera.fp@gmail.com) | [LinkedIn](https://www.linkedin.com/in/alcorredera/) | [Blog de tecnología](https://albertocorrederaprofesortecnologia.wordpress.com)
+[Web](https://acorredera.github.io/) | [al.corredera@gmail.com](mailto:al.corredera@gmail.com) | [LinkedIn](https://www.linkedin.com/in/alcorredera/) | [Blog de tecnología](https://albertocorrederaprofesortecnologia.wordpress.com)
 
 Gracias por pasarte por aquí. ¡Nos vemos entre commits!
