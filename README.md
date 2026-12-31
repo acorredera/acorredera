@@ -6,14 +6,14 @@ Enseño inteligencia artificial, de los modelos generativos a su uso en la empre
 
 También creo contenido educativo y participo en proyectos de innovación docente.
 
-[Docencia](#docencia) | [Libros](#libros-en-preparación) | [Proyectos](#proyectos-educativos) | [Recorrido](#de-la-empresa-al-aula) | [Investigación](#investigación) | [Contacto](#contacto)
+[Docencia](#docencia) | [Libros](#libros) | [Proyectos](#proyectos-educativos) | [Recorrido](#de-la-empresa-al-aula) | [Investigación](#investigación) | [Contacto](#contacto)
 
 ## Docencia
 
 Soy profesor en U-tad, en tres titulaciones:
 
 **Modelos Generativos**<br>
-Máster Universitario en Inteligencia Artificial.
+Máster Universitario en Inteligencia Artificial Aplicada a la Ingeniería del Software.
 
 **Programación de Inteligencia Artificial**<br>
 Curso de Especialización en Inteligencia Artificial y Big Data.<br>
@@ -28,11 +28,25 @@ ERP y CRM con ERPNext y Odoo: instalación, configuración, API, informes y desa
 - **IES Ignacio Ellacuría**, Madrid. Ciclos de Sistemas Microinformáticos y Redes (SMR) y Desarrollo de Aplicaciones Web (DAW), y Tecnología.
 - **IE School of Science and Technology.** Mentor de proyectos de innovación tecnológica y emprendimiento.
 
-## Libros en preparación
+## Libros
+
+### Próximamente
 
 <p align="center">
-  <img src="imagenes/libro_sensor.svg" width="38%" alt="Portada provisional de Del sensor a la decisión">
-  <img src="imagenes/libro_sge.svg" width="38%" alt="Portada provisional de Sistemas de gestión empresarial">
+  <img src="imagenes/cubierta_modelos_generativos.jpg" width="34%" alt="Cubierta de Modelos generativos: de la teoría al código">
+  &nbsp;
+  <a href="https://www.amazon.es/dp/B0HW534SB6"><img src="imagenes/cubierta_sabe_tu_jefe.jpg" width="31.6%" alt="Cubierta de ¿Sabe tu jefe cómo te sientes?"></a>
+</p>
+
+- **Modelos generativos: de la teoría al código.** Autoencoders, GAN, difusión, LLM y RAG con PyTorch. 498 páginas. Previsto para enero de 2027. ISBN 978-84-09-96292-1.
+- **¿Sabe tu jefe cómo te sientes?** Las máquinas que leen emociones y la ley que las frenó. Divulgación a partir de mi tesis doctoral. Previsto para febrero de 2027, con edición en inglés para Kindle. [Resérvalo en Amazon](https://www.amazon.es/dp/B0HW534SB6).
+
+### En preparación
+
+<p align="center">
+  <img src="imagenes/libro_sensor.svg" width="25%" alt="Ilustración del libro Del sensor a la decisión">
+  &nbsp;
+  <img src="imagenes/libro_sge.svg" width="25%" alt="Ilustración del libro Sistemas de gestión empresarial">
 </p>
 
 - **Del sensor a la decisión.** Reglas, modelos y agentes de IA en la empresa conectada. *Título provisional.*
