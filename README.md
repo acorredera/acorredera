@@ -60,7 +60,7 @@ ERP y CRM con ERPNext y Odoo: instalación, configuración, API, informes y desa
 
 ## Recorrido profesional
 
-<img src="imagenes/recorrido.svg" width="100%" alt="Recorrido: IBM desde 1998, Software AG desde 2013, fundador y CTO de ERIS Innovation desde 2015, doctorado en la Universidad Politécnica de Madrid en 2019, CTO en dos empresas de Londres desde 2021 y arquitecto de Soluciones de Seguridad en San2 desde 2026.">
+<img src="imagenes/recorrido.svg" width="100%" alt="Recorrido: IBM desde 1998, Software AG desde 2013, fundador y CTO de ERIS Innovation desde 2015, doctorado en la Universidad Politécnica de Madrid en 2020, CTO en dos empresas de Londres desde 2021 y arquitecto de Soluciones de Seguridad en San2 desde 2026.">
 
 <details>
 <summary><b>Ver el recorrido con detalle</b></summary>
@@ -74,7 +74,7 @@ ERP y CRM con ERPNext y Odoo: instalación, configuración, API, informes y desa
 - **Software AG**, 2013-2015. Grandes cuentas del sector financiero.
 - **IBM**, 1998-2013. Alianzas técnicas en Europa y, después, transformación digital en defensa, justicia y salud.
 
-**Formación:** Doctor Ingeniero de Telecomunicación (Universidad Politécnica de Madrid, 2019), Programa de Dirección General (IESE, 2016), MBA (INSEAD, 2006) e Ingeniero de Telecomunicación (UPM, 1995).
+**Formación:** Doctor Ingeniero de Telecomunicación (Universidad Politécnica de Madrid, 2020), Programa de Dirección General (IESE, 2016), MBA (INSEAD, 2006) e Ingeniero de Telecomunicación (UPM, 1995).
 
 </details>
 
